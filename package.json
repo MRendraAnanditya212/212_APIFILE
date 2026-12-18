@@ -17,5 +17,16 @@
   "bugs": {
     "url": "https://github.com/MRendraAnanditya212/212_APIFILE/issues"
   },
-  "homepage": "https://github.com/MRendraAnanditya212/212_APIFILE#readme"
+  "homepage": "https://github.com/MRendraAnanditya212/212_APIFILE#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "nodemon": "^3.1.14",
+    "pg": "^8.23.1",
+    "sequelize": "^6.37.8",
+    "sequelize-cli": "^6.6.5"
+  }
 }
